@@ -1,0 +1,18 @@
+//
+//  Storyboard.swift
+//  ClimaBeats
+//
+//  Created by Himel on 13/11/23.
+//
+
+import Foundation
+
+struct Constants {
+    struct Storyboard {
+        static let homeViewController = "HomeVC"
+        static let ViewController = "VC"
+        static let weatherViewController = "WeatherVC"
+        
+
+    }
+}
